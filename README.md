@@ -1,4 +1,4 @@
-<p align="center"><img src="banner-sakie.jpg" alt="SAKIΞ.me, I build tools I use." width="100%"></p>
+<p align="center"><img src="banner-sakie.png" alt="SAKIΞ.me" width="100%"></p>
 
 Hi, I'm Sakuya. SAKIΞ online.
 
@@ -10,14 +10,22 @@ Just be careful, the shovel is already on its way to your tibias.
 
 But don't be afraid, I'm usually friendly. ღ
 
-## What I'm building
+## Tozen
 
-| | |
-|---|---|
-| **[mixscribe](https://github.com/sakie-me/mixscribe)** | Finds the tracks of a DJ set and writes the timestamps for you. Early days, two things work so far. |
-| **[fracas-obs](https://github.com/sakie-me/fracas-obs)** | Audio-reactive visuals for OBS, made for DJ sets. Free and open source. |
-| **[b2boip](https://github.com/sakie-me/b2boip)** | Back to back DJing over the internet, each of you in your own DJ software. Research stage. |
-| **[spectacle-scrolling](https://github.com/sakie-me/spectacle-scrolling)** | A fork of KDE Spectacle that can capture a scrolling page. Unofficial. |
+**Tozen (当然)** means "naturally" in Japanese. Tools that tell you what you need and never grab your attention.
+
+- **[Tozen Home](https://github.com/sakie-me/tozen-home)** · A calm Android home screen: a list of words instead of icons, one-swipe search. No internet access, nothing leaves your phone.
+- **[Tozen Phone](https://github.com/sakie-me/tozen-phone)** · A calm Android phone app: unknown callers and telemarketers go to voicemail, every call leaves a trace. No internet access.
+
+## DJ & VR
+
+- **[mixscribe](https://github.com/sakie-me/mixscribe)** · A small DJ toolbox: finds the tracks of a recorded set and timestamps them for YouTube, checks if your FLACs are really lossless. Runs on your computer.
+- **[fracas-obs](https://github.com/sakie-me/fracas-obs)** · Audio-reactive visuals for OBS, made for DJ sets. Free and open source.
+- **[b2boip](https://github.com/sakie-me/b2boip)** · Back to back DJing over the internet, each of you in your own DJ software. Research stage.
+
+## Fixes for tools I use
+
+- **[spectacle-scrolling](https://github.com/sakie-me/spectacle-scrolling)** · A fork of KDE Spectacle that can capture a scrolling page. Unofficial.
 
 ## Elsewhere
 
