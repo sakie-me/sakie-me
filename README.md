@@ -12,7 +12,7 @@ But don't be afraid, I'm usually friendly. ღ
 
 ## Tozen
 
-**Tozen (当然)** means "naturally" in Japanese. Tools that tell you what you need and never grab your attention.
+**Tozen (当然)** means "naturally" in Japanese. Tools that get you straight to what you came for, without grabbing your attention on the way.
 
 - **[Tozen Home](https://github.com/sakie-me/tozen-home)** · A calm Android home screen: a list of words instead of icons, one-swipe search. No internet access, nothing leaves your phone.
 - **[Tozen Phone](https://github.com/sakie-me/tozen-phone)** · A calm Android phone app: unknown callers and telemarketers go to voicemail, every call leaves a trace. No internet access.
