@@ -14,8 +14,20 @@ But don't be afraid, I'm usually friendly. ღ
 
 **Tozen (当然)** means "naturally" in Japanese. Tools that get you straight to what you came for, without grabbing your attention on the way.
 
-- **[Tozen Home](https://github.com/sakie-me/tozen-home)** · A calm Android home screen: a list of words instead of icons, one-swipe search. No internet access, nothing leaves your phone.
-- **[Tozen Phone](https://github.com/sakie-me/tozen-phone)** · A calm Android phone app: unknown callers and telemarketers go to voicemail, every call leaves a trace. No internet access.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sakie-me/tozen-home">Tozen Home</a></h3>
+<p>A calm Android home screen: a list of words instead of icons, one-swipe search. No internet access, nothing leaves your phone.</p>
+<a href="https://github.com/sakie-me/tozen-home"><img src="tozen-home.png" alt="Tozen Home: home screen and theme options" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sakie-me/tozen-phone">Tozen Phone</a></h3>
+<p>A calm Android phone app: unknown callers and telemarketers go to voicemail, every call leaves a trace. No internet access.</p>
+<a href="https://github.com/sakie-me/tozen-phone"><img src="tozen-phone.png" alt="Tozen Phone: filtered recent calls and incoming call" width="100%"></a>
+</td>
+</tr>
+</table>
 
 ## DJ & VR
 
