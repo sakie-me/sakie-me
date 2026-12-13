@@ -10,7 +10,6 @@ Hi, I'm Sakuya, SAKIΞ online. I DJ in VRChat, I rave a lot, and I lead way too 
 | **[fracas-obs](https://github.com/sakie-me/fracas-obs)** | Audio-reactive visuals for OBS, made for DJ sets. Free and open source. |
 | **[b2boip](https://github.com/sakie-me/b2boip)** | Back to back DJing over the internet, each of you in your own DJ software. Research stage. |
 | **[spectacle-scrolling](https://github.com/sakie-me/spectacle-scrolling)** | A fork of KDE Spectacle that can capture a scrolling page. Unofficial. |
-| **[Antra, SAKIΞ edition](https://github.com/sakie-me/Antra)** | A fork of [Antra](https://github.com/anandprtp/Antra) with my own work on top: a rebuilt Spotify library tab (folders, sorting, mixes, albums and artists views, local cache), new icons and a theme. Unofficial. |
 
 ## Elsewhere
 
