@@ -1,6 +1,14 @@
 <p align="center"><img src="banner-sakie.jpg" alt="SAKIΞ.me, I build tools I use." width="100%"></p>
 
-Hi, I'm Sakuya, SAKIΞ online. I DJ in VRChat, I rave a lot, and I lead way too many projects at once because my head is full of ideas and my attention span is not. Most of what's here comes from a chore I got tired of doing by hand after a set.
+Hi, I'm Sakuya. SAKIΞ online.
+
+I build tools I use. A creative mind that gets into pretty much anything that catches my interest.
+Leatherworking, graphic design, VJing, woodworking, sewing and knitting, web development, DJing...
+I like pulling things apart and building them back better. I have very little patience for unnecessary complexity or artificial limitations.
+Wanna piss me off? Just tell me "it is what it is" or "because that's how it's done".
+Just be careful, the shovel is already on its way to your tibias.
+
+But don't be afraid, I'm usually friendly. ღ
 
 ## What I'm building
 
