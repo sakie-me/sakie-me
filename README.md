@@ -31,5 +31,3 @@ But don't be afraid, I'm usually friendly. ღ
 
 - Website: [sakie.me](https://sakie.me)
 - DJ sets and VR raves: [youtube.com/@sakie-vr](https://www.youtube.com/@sakie-vr)
-
-<sub>Original Avatar by [Larens](https://larensvr.com/) (@_Larens).</sub>
