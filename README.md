@@ -30,4 +30,8 @@ But don't be afraid, I'm usually friendly. ღ
 ## Elsewhere
 
 - Website: [sakie.me](https://sakie.me)
-- DJ sets and VR raves: [youtube.com/@sakie-vr](https://www.youtube.com/@sakie-vr)
+- YouTube: [@sakie-vr](https://www.youtube.com/@sakie-vr)
+- Bluesky: [@sakie.me](https://bsky.app/profile/sakie.me)
+- VRChat: [SAKIΞ](https://vrchat.com/home/user/usr_90c96b23-f4a0-47d8-b26c-9ef04be0a7fd)
+- MNL · Mini Night Lab: [VRChat group](https://vrc.group/MNL.2750)
+- Buy Me a Coffee: [support me &lt;3](https://buymeacoffee.com/edzeterak)
